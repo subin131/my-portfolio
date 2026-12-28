@@ -71,6 +71,7 @@ export default function App() {
         </button>
       </header>
 
+
       <main ref={track} tabIndex={0} className="flex min-h-0 flex-1 flex-col gap-8 px-6 pb-8 md:flex-row md:overflow-x-auto">
         <Sheet id="Intro" title="Subin Satyal" note="latest: tinkering on ShipKit ↓">
           <p className="text-4xl leading-tight font-medium">I turn ideas into products people can use.</p>
