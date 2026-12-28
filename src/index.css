@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-hand: "Caveat", cursive;
+  --color-paper: #f7f9fc;
+  --color-ink: #14213d;
+  --color-line: #9db2d6;
+  --color-pen: #2451d6;
+}
+
+:root.dark {
+  --color-paper: #0f1b33;
+  --color-ink: #e6edfb;
+  --color-line: #36507f;
+  --color-pen: #8fb0ff;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--color-line) 22%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--color-line) 22%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+a:focus-visible, button:focus-visible, main:focus-visible { outline: 2px solid var(--color-pen); outline-offset: 3px; }
