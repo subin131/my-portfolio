@@ -73,8 +73,8 @@ export default function App() {
 
       <main ref={track} tabIndex={0} className="flex min-h-0 flex-1 flex-col gap-8 px-6 pb-8 md:flex-row md:overflow-x-auto">
         <Sheet id="Intro" title="Subin Satyal" note="latest: tinkering on ShipKit ↓">
-          <p className="text-4xl leading-tight font-medium">I build web and mobile apps, from the interface to the backend.</p>
-          <p className="mt-6 opacity-80">Software engineer in Banepa, Nepal.</p>
+          <p className="text-4xl leading-tight font-medium">I turn ideas into products people can use.</p>
+          <p className="mt-6 opacity-80">Software engineer in Banepa, Nepal. Data and AI enthusiast.</p>
           <ul className="mt-8 flex flex-wrap gap-5">
             {links.map((l) => (
               <li key={l.label}>

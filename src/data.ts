@@ -4,7 +4,7 @@ export const links = [
   { label: 'Email', href: 'mailto:satyalsubin33@gmail.com' },
 ]
 
-// Newest first
+// In progress first, then live
 export const projects = [
   { name: 'ShipKit', note: 'in progress', text: 'Open-source Expo + Django mobile starter kit (working title).', href: '' },
   { name: 'Project Aama', note: 'live', text: 'Hospital appointment and content management system with role-based portals for patients, doctors, front desk, content managers and admins. Django REST, PostgreSQL, Next.js.', href: 'https://www.projectaama.com/' },
@@ -27,6 +27,7 @@ export const skills = {
 
 export const education = [
   { title: 'BSc (Hons) Computer Science', at: 'Sunway International Business School (affiliated with IUKL, Malaysia)', when: '2020 – Feb 2023' },
+  { title: 'Winter School of AI in Education', at: 'IIT Bombay', when: 'Dec 2021' },
   { title: '+2 (Grades 11 and 12)', at: 'Nepal Mega College', when: '2016 – 2018' },
   { title: 'SLC (Grade 10)', at: 'Samata Shiksha Niketan', when: '2016' },
 ]
