@@ -6,9 +6,9 @@ export const links = [
 
 // Newest first
 export const projects = [
+  { name: 'ShipKit', note: 'in progress', text: 'Open-source Expo + Django mobile starter kit (working title).', href: '' },
   { name: 'Project Aama', note: 'live', text: 'Hospital appointment and content management system with role-based portals for patients, doctors, front desk, content managers and admins. Django REST, PostgreSQL, Next.js.', href: 'https://www.projectaama.com/' },
   { name: 'Brainycube', note: 'live', text: 'Website for Brainycube Research Organization.', href: 'https://www.brainycube.org.np/' },
-  { name: 'ShipKit', note: 'in progress', text: 'Open-source Expo + Django mobile starter kit (working title).', href: '' },
   { name: 'pdfmergely', note: 'live', text: 'A website for merging PDFs.', href: 'https://pdfmergely.com' },
   { name: 'Home automation', note: 'bronze medal', text: 'Arduino Mega + ESP8266, controlled from a website. Awarded at the 4th Nepal Youth Science Summit.', href: '' },
 ]
